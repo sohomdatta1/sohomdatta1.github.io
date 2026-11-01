@@ -1,9 +1,9 @@
 ---
-title: Android Apps Expose Device Identifiers to Web-Based Trackers
+title: How Android Apps Leak Device Identifiers Across the Native–Web Boundary
 layout: writeups
 ---
 
-# Android apps expose device identifiers to web-based trackers
+# How Android Apps Leak Device Identifiers Across the Native–Web Boundary
 
 *In a recent ~40-minute play session with the Android game Wordscapes, I observed the device's Advertising ID appearing in 859 outgoing Web API events across numerous advertising and measurement endpoints. It turns out Android code injected it into an embedded WebView, where an ironSource ad-player script transmitted it to Unity's advertising infrastructure.*
 
