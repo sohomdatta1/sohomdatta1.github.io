@@ -149,6 +149,27 @@ blockquote {
   font-style:italic;
 }
 
+blockquote.note {
+  font-style:normal;
+  background-color:var(--raised-bg);
+  border-left:4px solid var(--primary-color);
+  border-radius:0 5px 5px 0;
+  padding:0.6em 1em;
+  margin:1em 0;
+}
+
+blockquote.note > p:first-child {
+  margin-top:0;
+}
+
+blockquote.note > p:last-child {
+  margin-bottom:0;
+}
+
+blockquote.note strong:first-child {
+  color:var(--primary-color);
+}
+
 code, pre {
   font-family: "JetBrains Mono", Consolas, "Liberation Mono", monospace;
   background-color: #161b22;
@@ -172,12 +193,14 @@ th, td {
 }
 
 dt {
-  color:#444;
+  color:var(--text-color);
   font-weight:500;
 }
 
 th {
-  color:#444;
+  color:var(--text-color);
+  font-weight:600;
+  background-color:var(--raised-bg);
 }
 
 img {
