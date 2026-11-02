@@ -6,7 +6,7 @@ layout: subpage
 # Writeups
 
 <div class="card">
- <a href="/writeups/cross-boundary-mobile-tracking"><div class="card-title">Android Apps Expose Device Identifiers to Web-Based Trackers Through Native Bridges</div></a>
+ <a href="/writeups/cross-boundary-mobile-tracking"><div class="card-title">How Android Apps Leak Device Identifiers Across the Native-Web Boundary</div></a>
  <div class="small-text">In 10,000 Android apps, we traced advertising identifiers, location information, and device attributes from native SDKs into embedded web code and onward to external services.</div>
  <div class="bubbles"><div>Android privacy</div><div>WebViews</div><div>NDSS 2026</div></div>
 </div>
